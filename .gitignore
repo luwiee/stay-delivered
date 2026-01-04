@@ -1,0 +1,53 @@
+# Environment files
+.env
+.env.local
+.env.staging
+.env.production
+.env*.local
+
+# Keep example
+!.env.example
+
+# Node
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+build/
+.vercel/
+
+# Firebase
+.firebase/
+firebase-debug.log
+.firebaserc
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+.cache/
+.temp/

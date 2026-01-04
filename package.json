@@ -1,0 +1,29 @@
+{
+  "name": "stay-delivered-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "env:staging": "shx cp .env.staging .env.local && echo Switched to STAGING environment",
+    "env:production": "shx cp .env.production .env.local && echo Switched to PRODUCTION environment",
+    "env:check": "node -e \"const fs=require('fs'); const env=fs.readFileSync('.env.local','utf8'); const match=env.match(/NEXT_PUBLIC_FIREBASE_PROJECT_ID=(.+)/); console.log('Active environment:', match ? match[1] : 'NOT SET');\"",
+    "dev": "next dev",
+    "dev:staging": "npm run env:staging && next dev",
+    "dev:production": "npm run env:production && next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "firebase": "^10.7.0",
+    "next": "14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "shx": "^0.3.4",
+    "typescript": "^5.0.0"
+  }
+}
